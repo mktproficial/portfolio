@@ -1,0 +1,126 @@
+.journey {
+  background: #0f1116;
+  border-top: 1px solid rgba(42, 47, 58, 0.5);
+  border-bottom: 1px solid rgba(42, 47, 58, 0.5);
+}
+
+.journey__timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 920px;
+}
+
+.journey__item {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 0 24px;
+  align-items: stretch;
+}
+
+.journey__marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 6px;
+}
+
+.journey__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 0 4px rgba(196, 245, 106, 0.08);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.journey__line {
+  width: 1px;
+  flex: 1;
+  background: linear-gradient(to bottom, rgba(196, 245, 106, 0.35), rgba(42, 47, 58, 0.6));
+  margin-top: 4px;
+  min-height: 24px;
+}
+
+.journey__item:last-child .journey__line {
+  background: linear-gradient(to bottom, rgba(196, 245, 106, 0.25), transparent);
+}
+
+.journey__content {
+  padding: 0 0 44px 0;
+  min-width: 0;
+}
+
+.journey__item:last-child .journey__content {
+  padding-bottom: 0;
+}
+
+.journey__meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+  min-height: 24px;
+}
+
+.journey__period {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.journey__tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.03em;
+  color: #a2aab6;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.journey__title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 10px;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.journey__description {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--text-muted);
+  margin: 0;
+  max-width: 720px;
+  text-wrap: pretty;
+}
+
+@media (max-width: 640px) {
+  .journey__item {
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 0 16px;
+  }
+
+  .journey__title {
+    font-size: 20px;
+  }
+
+  .journey__description {
+    font-size: 15px;
+  }
+
+  .journey__content {
+    padding-bottom: 36px;
+  }
+}

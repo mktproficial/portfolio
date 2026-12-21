@@ -1,0 +1,105 @@
+import { motion, useReducedMotion } from "framer-motion";
+import { Bot, Cpu, Code2, Sparkles } from "lucide-react";
+import SectionTitle from "../../components/SectionTitle/SectionTitle";
+import { profile } from "../../data/profile";
+import "./About.css";
+
+const highlights = [
+  {
+    icon: Bot,
+    title: "Robótica & Competições",
+    text: "Vínculo desde o final de 2022, com participação em atividades, competições e arbitragem.",
+  },
+  {
+    icon: Cpu,
+    title: "Hardware & Software",
+    text: "Da eletroeletrônica, microcontroladores e CLPs às aplicações web.",
+  },
+  {
+    icon: Code2,
+    title: "Sistemas & APIs",
+    text: "Desenvolvimento com lógica, organização e foco em problemas reais.",
+  },
+  {
+    icon: Sparkles,
+    title: "Evolução constante",
+    text: "Análise técnica, trabalho em equipe e aprendizado contínuo.",
+  },
+];
+
+export default function About() {
+  const reduce = useReducedMotion();
+
+  const reveal = (delay = 0) => ({
+    initial: reduce ? { opacity: 1 } : { opacity: 0, y: 20 },
+    whileInView: { opacity: 1, y: 0 },
+    viewport: { once: true, margin: "-80px" },
+    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1], delay },
+  });
+
+  return (
+    <section className="about section" id="sobre" aria-labelledby="about-heading">
+      <div className="container">
+        <SectionTitle
+          headingId="about-heading"
+          eyebrow="Sobre mim"
+          title="Entre programação, sistemas e robótica."
+          description="Formação técnica em eletroeletrônica e prática voltada a construir soluções bem estruturadas."
+          as="h2"
+        />
+
+        <div className="about__grid">
+          <motion.div className="about__text" {...reveal(0.05)}>
+            <div className="about__paragraphs">
+              {profile.about.map((paragraph, index) => (
+                <p key={index} className="about__paragraph">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+
+            <div className="about__signature">
+              <span className="about__signature-line" aria-hidden="true" />
+              <span className="about__signature-name">{profile.shortName}</span>
+            </div>
+          </motion.div>
+
+          <motion.div className="about__panel" {...reveal(0.15)}>
+            <div className="about__panel-inner">
+              <div className="about__panel-header">
+                <span className="about__panel-tag">em resumo</span>
+                <span className="about__panel-index" aria-hidden="true">/01</span>
+              </div>
+
+              <ul className="about__highlights">
+                {highlights.map((item) => {
+                  const Icon = item.icon;
+                  return (
+                    <li key={item.title} className="about__highlight">
+                      <div className="about__highlight-icon">
+                        <Icon size={20} strokeWidth={1.6} />
+                      </div>
+                      <div className="about__highlight-body">
+                        <h3 className="about__highlight-title">{item.title}</h3>
+                        <p className="about__highlight-text">{item.text}</p>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+
+              <div className="about__panel-footer">
+                <p className="about__panel-quote">
+                  <span className="about__panel-quote-mark" aria-hidden="true">
+                    &ldquo;
+                  </span>
+                  Tecnologia é meio. O valor está no que ela resolve.
+                </p>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
