@@ -31,7 +31,7 @@
 }
 
 .projects__all-link:hover {
-  color: var(--accent);
+  color: var(--accent-soft);
   border-color: var(--accent);
 }
 
@@ -64,7 +64,7 @@
   margin-top: 32px;
   font-size: 14px;
   line-height: 1.75;
-  color: #7f8795;
+  color: #9c95ad;
   display: flex;
   align-items: flex-start;
   gap: 14px;
@@ -83,13 +83,13 @@
 .projects__note-link {
   color: var(--text-soft);
   text-decoration: underline;
-  text-decoration-color: rgba(196, 245, 106, 0.35);
+  text-decoration-color: rgba(217, 0, 255, 0.45);
   text-underline-offset: 3px;
   transition: color var(--transition), text-decoration-color var(--transition);
 }
 
 .projects__note-link:hover {
-  color: var(--accent);
+  color: var(--accent-soft);
   text-decoration-color: var(--accent);
 }
 

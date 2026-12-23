@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { Bot, Cpu, Code2, Sparkles } from "lucide-react";
+import { MKHexSymbol } from "../../components/Brand/BrandMark";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import { profile } from "../../data/profile";
 import "./About.css";
@@ -44,7 +45,7 @@ export default function About() {
           headingId="about-heading"
           eyebrow="Sobre mim"
           title="Entre programação, sistemas e robótica."
-          description="Formação técnica em eletroeletrônica e prática voltada a construir soluções bem estruturadas."
+          description="Conectando hardware, automação e desenvolvimento de software em soluções reais."
           as="h2"
         />
 
@@ -52,13 +53,19 @@ export default function About() {
           <motion.div className="about__text" {...reveal(0.05)}>
             <div className="about__paragraphs">
               {profile.about.map((paragraph, index) => (
-                <p key={index} className="about__paragraph">
+                <p
+                  key={index}
+                  className={`about__paragraph${index === 0 ? " about__paragraph--lead" : ""}`}
+                >
                   {paragraph}
                 </p>
               ))}
             </div>
 
             <div className="about__signature">
+              <div className="about__avatar" aria-hidden="true">
+                <MKHexSymbol size={24} strokeWidth={6.5} uniform />
+              </div>
               <span className="about__signature-line" aria-hidden="true" />
               <span className="about__signature-name">{profile.shortName}</span>
             </div>

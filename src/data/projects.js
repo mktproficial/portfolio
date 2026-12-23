@@ -9,7 +9,7 @@ export const projects = [
     github: "https://github.com/mktproficial/Web",
     demo: "",
     image: "",
-    accent: "#C4F56A",
+    accent: "#D900FF",
   },
   {
     id: "sistema-financeiro-familiar",
@@ -21,7 +21,7 @@ export const projects = [
     github: "https://github.com/mktproficial/gestao-financeira",
     demo: "",
     image: "",
-    accent: "#8FD96A",
+    accent: "#7C00FF",
   },
 ];
 
@@ -35,5 +35,5 @@ export const projects = [
 //   github: "https://github.com/mktproficial/repositorio",
 //   demo: "",
 //   image: "",
-//   accent: "#A8E85C",
+//   accent: "#B44CFF",
 // }

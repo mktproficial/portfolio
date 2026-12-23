@@ -22,7 +22,7 @@
   display: inline-block;
   width: 28px;
   height: 1px;
-  background: var(--accent);
+  background: var(--accent-gradient);
   flex-shrink: 0;
 }
 

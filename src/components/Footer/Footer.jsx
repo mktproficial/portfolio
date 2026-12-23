@@ -1,18 +1,20 @@
+import { Link } from "react-router";
 import { Mail, ArrowUp } from "lucide-react";
+import { MKLogo } from "../Brand/BrandMark";
 import { GitHubIcon, InstagramIcon, LinkedInIcon } from "../Icons/BrandIcons";
 import { profile } from "../../data/profile";
-import { isNonEmptyString, scrollToSection } from "../../utils/scrollToSection";
+import { isNonEmptyString } from "../../utils/scrollToSection";
 import "./Footer.css";
 
 const CURRENT_YEAR = new Date().getFullYear();
 
 const navLinks = [
-  { label: "Início", href: "#inicio" },
-  { label: "Sobre", href: "#sobre" },
-  { label: "Habilidades", href: "#habilidades" },
-  { label: "Projetos", href: "#projetos" },
-  { label: "Trajetória", href: "#trajetoria" },
-  { label: "Contato", href: "#contato" },
+  { label: "Início", to: "/" },
+  { label: "Sobre", to: "/sobre" },
+  { label: "Habilidades", to: "/habilidades" },
+  { label: "Projetos", to: "/projetos" },
+  { label: "Trajetória", to: "/trajetoria" },
+  { label: "Contato", to: "/contato" },
 ];
 
 export default function Footer() {
@@ -20,11 +22,6 @@ export default function Footer() {
   const hasInstagram = isNonEmptyString(profile.instagram);
   const hasLinkedin = isNonEmptyString(profile.linkedin);
   const hasEmail = isNonEmptyString(profile.email);
-
-  const handleNavClick = (e, href) => {
-    e.preventDefault();
-    scrollToSection(href);
-  };
 
   const handleBackToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -35,16 +32,20 @@ export default function Footer() {
       <div className="container">
         <div className="footer__top">
           <div className="footer__brand">
-            <a
+            <Link
               className="footer__logo"
-              href="#inicio"
-              onClick={(e) => handleNavClick(e, "#inicio")}
-              aria-label="Voltar ao início"
+              to="/"
+              aria-label={`Voltar ao início — ${profile.initials}`}
             >
-              <span className="footer__logo-mark" aria-hidden="true">&lt;</span>
-              <span className="footer__logo-initials">{profile.initials}</span>
-              <span className="footer__logo-mark" aria-hidden="true"> /&gt;</span>
-            </a>
+              <MKLogo symbolSize={30} wordmarkHeight={20} />
+            </Link>
+            <p className="footer__pillars">
+              <span>TECNOLOGIA</span>
+              <span aria-hidden="true">·</span>
+              <span>DESENVOLVIMENTO</span>
+              <span aria-hidden="true">·</span>
+              <span>INOVAÇÃO</span>
+            </p>
             <p className="footer__tagline">
               {profile.name} — desenvolvimento de sistemas, automação e robótica.
             </p>
@@ -54,14 +55,10 @@ export default function Footer() {
             <p className="footer__nav-label">Navegação</p>
             <ul className="footer__nav-list">
               {navLinks.map((link) => (
-                <li key={link.href}>
-                  <a
-                    className="footer__nav-link"
-                    href={link.href}
-                    onClick={(e) => handleNavClick(e, link.href)}
-                  >
+                <li key={link.to}>
+                  <Link className="footer__nav-link" to={link.to}>
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

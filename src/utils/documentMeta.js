@@ -1,16 +1,5 @@
-function escapeXml(value) {
-  return String(value)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&apos;");
-}
-
-function buildFaviconDataUri(initials) {
-  const label = escapeXml((initials || "").trim().slice(0, 3).toUpperCase() || "PF");
-  const fontSize = label.length >= 3 ? 19 : 24;
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1C2028"/><rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#2A2F3A" stroke-width="1"/><text x="32" y="40" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="${fontSize}" font-weight="700" fill="#C4F56A" text-anchor="middle" letter-spacing="0.5">${label}</text><circle cx="50" cy="16" r="3" fill="#C4F56A"/></svg>`;
+function buildFaviconDataUri() {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><defs><linearGradient id="g" x1="12%" y1="10%" x2="88%" y2="90%"><stop offset="0%" stop-color="#D900FF"/><stop offset="50%" stop-color="#9A2EFF"/><stop offset="100%" stop-color="#D900FF"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#050507"/><rect x="1" y="1" width="62" height="62" rx="13" stroke="#221530" stroke-width="1.5"/><polygon points="32,12 49.3,22 49.3,42 32,52 14.7,42 14.7,22" stroke="url(#g)" stroke-width="4.5" stroke-linejoin="miter"/></svg>`;
   return `data:image/svg+xml,${encodeURIComponent(svg)}`;
 }
 
@@ -79,6 +68,6 @@ export function syncDocumentMeta(profile) {
       document.head.appendChild(icon);
     }
     icon.setAttribute("type", "image/svg+xml");
-    icon.setAttribute("href", buildFaviconDataUri(profile.initials));
+    icon.setAttribute("href", buildFaviconDataUri());
   }
 }

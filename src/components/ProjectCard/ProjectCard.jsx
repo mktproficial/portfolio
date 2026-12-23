@@ -1,4 +1,5 @@
-import { ExternalLink, FolderCode, ArrowUpRight } from "lucide-react";
+import { ExternalLink, ArrowUpRight } from "lucide-react";
+import { MKHexSymbol } from "../Brand/BrandMark";
 import { GitHubIcon } from "../Icons/BrandIcons";
 import { isNonEmptyString } from "../../utils/scrollToSection";
 import "./ProjectCard.css";
@@ -25,13 +26,16 @@ export default function ProjectCard({ project }) {
             <div className="project-card__placeholder-grid" />
             <div className="project-card__placeholder-glow" />
             <div className="project-card__placeholder-icon">
-              <FolderCode size={34} strokeWidth={1.2} />
+              <MKHexSymbol size={38} strokeWidth={5.5} />
             </div>
             <span className="project-card__placeholder-label">{type}</span>
           </div>
         )}
         <div className="project-card__media-top">
-          <span className="project-card__type">{type}</span>
+          <span className="project-card__type">
+            <MKHexSymbol size={14} strokeWidth={7} uniform />
+            <span>{type}</span>
+          </span>
         </div>
       </div>
 

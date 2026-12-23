@@ -1,7 +1,7 @@
 .journey {
-  background: #0f1116;
-  border-top: 1px solid rgba(42, 47, 58, 0.5);
-  border-bottom: 1px solid rgba(42, 47, 58, 0.5);
+  background: #08080c;
+  border-top: 1px solid rgba(42, 32, 58, 0.6);
+  border-bottom: 1px solid rgba(42, 32, 58, 0.6);
 }
 
 .journey__timeline {
@@ -31,7 +31,7 @@
   border-radius: 50%;
   background: var(--bg);
   border: 2px solid var(--accent);
-  box-shadow: 0 0 0 4px rgba(196, 245, 106, 0.08);
+  box-shadow: 0 0 0 4px rgba(217, 0, 255, 0.12);
   flex-shrink: 0;
   position: relative;
   z-index: 1;
@@ -40,13 +40,13 @@
 .journey__line {
   width: 1px;
   flex: 1;
-  background: linear-gradient(to bottom, rgba(196, 245, 106, 0.35), rgba(42, 47, 58, 0.6));
+  background: linear-gradient(to bottom, rgba(217, 0, 255, 0.4), rgba(46, 0, 79, 0.55));
   margin-top: 4px;
   min-height: 24px;
 }
 
 .journey__item:last-child .journey__line {
-  background: linear-gradient(to bottom, rgba(196, 245, 106, 0.25), transparent);
+  background: linear-gradient(to bottom, rgba(124, 0, 255, 0.32), transparent);
 }
 
 .journey__content {
@@ -72,16 +72,16 @@
   font-size: 12px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-soft);
 }
 
 .journey__tag {
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.03em;
-  color: #a2aab6;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  color: #bfb8cf;
+  background: rgba(124, 0, 255, 0.08);
+  border: 1px solid rgba(124, 0, 255, 0.2);
   padding: 5px 10px;
   border-radius: 4px;
 }

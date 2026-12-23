@@ -1,19 +1,24 @@
 :root {
   /* Colors */
-  --bg: #111318;
-  --bg-elevated: #181c23;
-  --surface: #1c2028;
-  --surface-hover: #232833;
-  --border: #2a2f3a;
-  --border-light: #363d4a;
+  --bg: #050507;
+  --bg-elevated: #0b0a10;
+  --surface: #0f0e15;
+  --surface-hover: #161320;
+  --border: #231d30;
+  --border-light: #362c4a;
 
-  --accent: #c4f56a;
-  --accent-dim: rgba(196, 245, 106, 0.12);
-  --accent-glow: rgba(196, 245, 106, 0.25);
+  --accent: #d900ff;
+  --accent-secondary: #7c00ff;
+  --accent-deep: #2e004f;
+  --accent-soft: #d166ff;
+  --accent-gradient: linear-gradient(135deg, #d900ff 0%, #7c00ff 100%);
+  --accent-cta: linear-gradient(135deg, #b500e6 0%, #7c00ff 100%);
+  --accent-dim: rgba(124, 0, 255, 0.14);
+  --accent-glow: rgba(217, 0, 255, 0.26);
 
-  --text: #f2f2f0;
-  --text-muted: #9298a3;
-  --text-soft: #c5c9d1;
+  --text: #ffffff;
+  --text-muted: #a6a0b4;
+  --text-soft: #d8d3e4;
 
   /* Typography */
   --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;

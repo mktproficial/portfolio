@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
+import { MKHexMesh, MKInstitutionalMark } from "../../components/Brand/BrandMark";
 import { GitHubIcon } from "../../components/Icons/BrandIcons";
 import { profile } from "../../data/profile";
 import { isNonEmptyString, scrollToSection } from "../../utils/scrollToSection";
@@ -24,12 +25,19 @@ export default function Hero() {
 
   return (
     <section className="hero" id="inicio">
+      <div className="hero__mesh-wrap" aria-hidden="true">
+        <MKHexMesh className="hero__mesh" />
+      </div>
       <div className="hero__glow hero__glow--a" aria-hidden="true" />
       <div className="hero__glow hero__glow--b" aria-hidden="true" />
 
       <div className="hero__inner container">
         <div className="hero__content">
-          <motion.p className="hero__eyebrow" {...fadeUp(0)}>
+          <motion.div className="hero__brand" {...fadeUp(0)}>
+            <MKInstitutionalMark />
+          </motion.div>
+
+          <motion.p className="hero__eyebrow" {...fadeUp(0.06)}>
             <span className="hero__eyebrow-line" aria-hidden="true" />
             <span className="hero__eyebrow-text">{profile.role}</span>
           </motion.p>
@@ -177,18 +185,6 @@ export default function Hero() {
           </div>
         </motion.div>
       </div>
-
-      <a
-        className="hero__scroll"
-        href="#sobre"
-        onClick={(e) => handleScrollToSection(e, "#sobre")}
-        aria-label="Rolar para a seção Sobre"
-      >
-        <span className="hero__scroll-label">Scroll</span>
-        <span className="hero__scroll-line" aria-hidden="true">
-          <span className="hero__scroll-drop" />
-        </span>
-      </a>
     </section>
   );
 }

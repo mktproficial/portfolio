@@ -1,0 +1,126 @@
+.page-view {
+  padding: calc(var(--header-height) + 44px) 0 88px;
+  min-height: calc(100svh - 220px);
+}
+
+/* Barra superior contextual na página de Projetos */
+.projects-page__top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.projects-page__top .page-header {
+  margin-bottom: 44px;
+}
+
+.projects-page__github {
+  margin-top: 0;
+  margin-bottom: 48px;
+}
+
+/* Coluna lateral contextual em /contato */
+.contact-page__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.contact-page__summary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.contact-page__meta-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.contact-page__meta-icon {
+  color: var(--accent-soft);
+  flex-shrink: 0;
+}
+
+.contact-page__note {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Navegação contextual no rodapé das páginas internas */
+.page-nav {
+  margin-top: 56px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.page-nav__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-soft);
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition: border-color var(--transition), color var(--transition),
+    background-color var(--transition);
+}
+
+.page-nav__link:hover {
+  border-color: var(--accent);
+  color: #ffffff;
+  background: var(--surface-hover);
+}
+
+@media (max-width: 980px) {
+  .page-view .contact__grid {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .projects-page__top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .projects-page__top .page-header {
+    margin-bottom: 20px;
+  }
+
+  .projects-page__github {
+    margin-bottom: 36px;
+  }
+}
+
+@media (max-width: 680px) {
+  .page-view {
+    padding: calc(var(--header-height) + 32px) 0 72px;
+  }
+
+  .page-nav {
+    margin-top: 44px;
+  }
+}

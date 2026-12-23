@@ -10,15 +10,15 @@ export const profile = {
   heroIntro:
     "Tenho formação técnica em eletroeletrônica e experiência prática com programação, desenvolvimento de APIs, microcontroladores, CLPs e atividades em robótica.",
   about: [
-    "Sou Guilherme Pereira Oliveira, tenho formação técnica em eletroeletrônica e atuo na prática entre software, automação e hardware. Trabalho com programação, desenvolvimento de APIs e aplicações web, além de ter contato direto com microcontroladores e CLPs.",
-    "Desde o final de 2022 estou vinculado à área de robótica, participando de atividades e competições e também atuando como árbitro em competições de robótica. Essa vivência fortalece minha capacidade de análise técnica, trabalho em equipe, raciocínio lógico e resolução de problemas sob demanda.",
-    "Conecto essa base técnica ao desenvolvimento de sistemas — unindo organização de código, atenção aos detalhes e evolução contínua em tecnologia, programação e robótica.",
+    "Sou Guilherme Pereira Oliveira, técnico em eletroeletrônica com atuação prática entre software, automação e hardware — desenvolvendo APIs, aplicações web e integrando microcontroladores e CLPs.",
+    "Desde o final de 2022 atuo com robótica, participando de projetos, competições e arbitragem. Essa vivência fortalece minha análise técnica, raciocínio lógico, trabalho em equipe e resolução de problemas sob pressão.",
+    "Levo essa base multidisciplinar para o desenvolvimento de sistemas, unindo organização de código, atenção aos detalhes e evolução contínua.",
   ],
   // Canais de contato e redes sociais (deixe em branco se ainda não houver perfil)
   email: "guime.polo05@gmail.com",
   github: "https://github.com/mktproficial",
   instagram: "https://www.instagram.com/g.mktproficial/",
-  linkedin: "", // ainda não possui perfil
+  linkedin: "https://www.linkedin.com/in/guilherme-mk",
   location: "São Luís, Maranhão, Brasil",
   // Usado no footer, favicon dinâmico e metadados (SEO)
   siteTitle: "Guilherme Pereira Oliveira | Software & Robótica",

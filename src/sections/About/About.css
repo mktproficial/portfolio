@@ -5,45 +5,73 @@
 .about__grid {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  gap: 64px;
+  gap: 56px;
   align-items: start;
+}
+
+.about__text {
+  min-width: 0;
 }
 
 .about__paragraphs {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 20px;
+  max-width: 60ch;
 }
 
 .about__paragraph {
-  font-size: 17px;
-  line-height: 1.9;
-  color: #caced6;
+  font-size: 16px;
+  line-height: 1.82;
+  color: #b9b2c8;
   margin: 0;
   text-wrap: pretty;
 }
 
-.about__paragraph:first-child::first-letter {
-  font-family: var(--font-display);
-  font-size: 3.2em;
-  font-weight: 600;
-  float: left;
-  line-height: 0.9;
-  margin: 10px 12px 0 0;
-  color: var(--accent);
+.about__paragraph--lead {
+  position: relative;
+  padding-left: 18px;
+  font-size: 18px;
+  line-height: 1.75;
+  font-weight: 500;
+  color: #f3effa;
+}
+
+.about__paragraph--lead::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 0;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--accent-gradient);
 }
 
 .about__signature {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   margin-top: 36px;
 }
 
+.about__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid rgba(217, 0, 255, 0.24);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 6px 20px rgba(46, 0, 79, 0.3);
+}
+
 .about__signature-line {
-  width: 40px;
+  width: 32px;
   height: 1px;
-  background: var(--accent);
+  background: var(--accent-gradient);
   flex-shrink: 0;
 }
 
@@ -79,13 +107,13 @@
   font-size: 12px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-soft);
 }
 
 .about__panel-index {
   font-family: var(--font-mono);
   font-size: 12px;
-  color: #7f8898;
+  color: #8f88a0;
   letter-spacing: 0.06em;
 }
 
@@ -108,9 +136,9 @@
   width: 44px;
   height: 44px;
   border-radius: 10px;
-  background: rgba(196, 245, 106, 0.07);
-  border: 1px solid rgba(196, 245, 106, 0.14);
-  color: var(--accent);
+  background: rgba(124, 0, 255, 0.11);
+  border: 1px solid rgba(217, 0, 255, 0.22);
+  color: var(--accent-soft);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -142,7 +170,7 @@
 .about__panel-quote {
   font-size: 15px;
   line-height: 1.75;
-  color: #b8bec9;
+  color: #ccc6d8;
   margin: 0;
   font-style: italic;
   position: relative;
@@ -150,7 +178,7 @@
 }
 
 .about__panel-quote-mark {
-  color: var(--accent);
+  color: var(--accent-soft);
   font-family: var(--font-display);
   font-size: 20px;
   font-style: normal;
@@ -170,13 +198,14 @@
 
 @media (max-width: 640px) {
   .about__paragraph {
-    font-size: 16px;
-    line-height: 1.85;
+    font-size: 15px;
+    line-height: 1.8;
   }
 
-  .about__paragraph:first-child::first-letter {
-    font-size: 2.8em;
-    margin-top: 8px;
+  .about__paragraph--lead {
+    padding-left: 14px;
+    font-size: 16.5px;
+    line-height: 1.72;
   }
 
   .about__panel-inner {
