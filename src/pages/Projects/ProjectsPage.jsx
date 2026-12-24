@@ -1,8 +1,10 @@
+import { useState } from "react";
 import { Link } from "react-router";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import PageHeader from "../../components/PageHeader/PageHeader";
 import ProjectCard from "../../components/ProjectCard/ProjectCard";
+import ProjectDetailsModal from "../../components/ProjectCard/ProjectDetailsModal";
 import { projects } from "../../data/projects";
 import { profile } from "../../data/profile";
 import { isNonEmptyString } from "../../utils/scrollToSection";
@@ -12,6 +14,7 @@ import "../PageSkeleton.css";
 export default function ProjectsPage() {
   const reduce = useReducedMotion();
   const hasGithub = isNonEmptyString(profile.github);
+  const [selectedProject, setSelectedProject] = useState(null);
 
   return (
     <section className="page-view projects" aria-labelledby="projects-page-heading">
@@ -60,7 +63,7 @@ export default function ProjectsPage() {
                     }
               }
             >
-              <ProjectCard project={project} />
+              <ProjectCard project={project} onOpenDetails={setSelectedProject} />
             </motion.div>
           ))}
         </div>
@@ -98,6 +101,11 @@ export default function ProjectsPage() {
           </Link>
         </nav>
       </div>
+
+      <ProjectDetailsModal
+        project={selectedProject}
+        onClose={() => setSelectedProject(null)}
+      />
     </section>
   );
 }

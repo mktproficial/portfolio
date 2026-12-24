@@ -1,7 +1,9 @@
+import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import ProjectCard from "../../components/ProjectCard/ProjectCard";
+import ProjectDetailsModal from "../../components/ProjectCard/ProjectDetailsModal";
 import { projects } from "../../data/projects";
 import { profile } from "../../data/profile";
 import { isNonEmptyString } from "../../utils/scrollToSection";
@@ -10,6 +12,7 @@ import "./Projects.css";
 export default function Projects() {
   const reduce = useReducedMotion();
   const hasGithub = isNonEmptyString(profile.github);
+  const [selectedProject, setSelectedProject] = useState(null);
 
   return (
     <section className="projects section" id="projetos" aria-labelledby="projects-heading">
@@ -61,7 +64,7 @@ export default function Projects() {
                     }
               }
             >
-              <ProjectCard project={project} />
+              <ProjectCard project={project} onOpenDetails={setSelectedProject} />
             </motion.div>
           ))}
         </div>
@@ -90,6 +93,11 @@ export default function Projects() {
           </motion.p>
         )}
       </div>
+
+      <ProjectDetailsModal
+        project={selectedProject}
+        onClose={() => setSelectedProject(null)}
+      />
     </section>
   );
 }

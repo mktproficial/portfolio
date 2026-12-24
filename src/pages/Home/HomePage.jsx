@@ -46,7 +46,7 @@ const OVERVIEW_BLOCKS = [
     index: "03",
     eyebrow: "Projetos",
     title: "Ideias que viraram código",
-    summary: `${projects.length} projetos em destaque focados em APIs REST, regras de negócio e organização de sistemas reais.`,
+    summary: `${projects.length} projetos em destaque unindo interfaces responsivas, dashboards, UI/UX e APIs REST.`,
     highlights: projects.map((project) => project.title),
     to: "/projetos",
     icon: FolderKanban,
