@@ -52,13 +52,6 @@
   max-width: 780px;
 }
 
-.home-hero__brand {
-  margin-bottom: 24px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid rgba(124, 0, 255, 0.22);
-  max-width: fit-content;
-}
-
 .home-hero__eyebrow {
   display: inline-flex;
   align-items: center;

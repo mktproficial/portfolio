@@ -1,0 +1,162 @@
+.polygon-backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+/* Camadas sutis de luz ambiente roxa */
+.polygon-backdrop__ambient {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.polygon-backdrop__ambient--top {
+  width: min(560px, 58vw);
+  height: min(560px, 58vw);
+  top: -80px;
+  right: -90px;
+  background: radial-gradient(
+    circle at 42% 42%,
+    rgba(124, 0, 255, 0.12) 0%,
+    rgba(46, 0, 79, 0.05) 48%,
+    transparent 74%
+  );
+}
+
+.polygon-backdrop__ambient--mid {
+  width: min(460px, 50vw);
+  height: min(460px, 50vw);
+  top: 40%;
+  left: -140px;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(217, 0, 255, 0.07) 0%,
+    rgba(124, 0, 255, 0.03) 48%,
+    transparent 72%
+  );
+}
+
+.polygon-backdrop__ambient--bottom {
+  width: min(440px, 48vw);
+  height: min(440px, 48vw);
+  bottom: -110px;
+  right: 4%;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(124, 0, 255, 0.08) 0%,
+    rgba(46, 0, 79, 0.03) 50%,
+    transparent 72%
+  );
+}
+
+/* Clusters SVG de polígonos roxos */
+.polygon-backdrop__cluster {
+  position: absolute;
+  display: block;
+  height: auto;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.polygon-backdrop__cluster--top-right {
+  top: 32px;
+  right: -96px;
+  width: min(540px, 48vw);
+  opacity: 0.42;
+  mask-image: radial-gradient(ellipse 84% 84% at 68% 36%, black 22%, transparent 94%);
+  -webkit-mask-image: radial-gradient(ellipse 84% 84% at 68% 36%, black 22%, transparent 94%);
+}
+
+.polygon-backdrop__cluster--mid-left {
+  top: 38%;
+  left: -112px;
+  width: min(400px, 38vw);
+  opacity: 0.34;
+  mask-image: radial-gradient(ellipse 84% 84% at 28% 50%, black 20%, transparent 92%);
+  -webkit-mask-image: radial-gradient(ellipse 84% 84% at 28% 50%, black 20%, transparent 92%);
+}
+
+.polygon-backdrop__cluster--bottom-right {
+  bottom: 24px;
+  right: -72px;
+  width: min(360px, 34vw);
+  opacity: 0.3;
+  mask-image: radial-gradient(ellipse 82% 82% at 64% 64%, black 20%, transparent 92%);
+  -webkit-mask-image: radial-gradient(ellipse 82% 82% at 64% 64%, black 20%, transparent 92%);
+}
+
+/* Variação geométrica sutil por rota interna */
+.polygon-backdrop[data-route="habilidades"] .polygon-backdrop__cluster--top-right {
+  transform: rotate(12deg) translateY(10px);
+}
+
+.polygon-backdrop[data-route="habilidades"] .polygon-backdrop__cluster--mid-left {
+  top: 46%;
+  transform: rotate(-8deg);
+}
+
+.polygon-backdrop[data-route="projetos"] .polygon-backdrop__cluster--top-right {
+  transform: rotate(-10deg) translateX(12px);
+}
+
+.polygon-backdrop[data-route="projetos"] .polygon-backdrop__cluster--bottom-right {
+  transform: rotate(14deg);
+}
+
+.polygon-backdrop[data-route="trajetoria"] .polygon-backdrop__cluster--mid-left {
+  top: 30%;
+  transform: rotate(10deg);
+}
+
+.polygon-backdrop[data-route="trajetoria"] .polygon-backdrop__cluster--bottom-right {
+  transform: rotate(-12deg) translateY(-16px);
+}
+
+.polygon-backdrop[data-route="contato"] .polygon-backdrop__cluster--top-right {
+  transform: rotate(18deg) scale(0.95);
+}
+
+.polygon-backdrop[data-route="contato"] .polygon-backdrop__cluster--mid-left {
+  top: 52%;
+  opacity: 0.28;
+}
+
+@media (max-width: 960px) {
+  .polygon-backdrop__cluster--top-right {
+    width: min(400px, 68vw);
+    right: -110px;
+    opacity: 0.3;
+  }
+
+  .polygon-backdrop__cluster--mid-left {
+    width: min(310px, 56vw);
+    left: -120px;
+    opacity: 0.24;
+  }
+
+  .polygon-backdrop__cluster--bottom-right {
+    width: min(290px, 52vw);
+    right: -96px;
+    opacity: 0.22;
+  }
+}
+
+@media (max-width: 640px) {
+  .polygon-backdrop__cluster--top-right {
+    top: 44px;
+    right: -120px;
+    opacity: 0.24;
+  }
+
+  .polygon-backdrop__cluster--mid-left {
+    opacity: 0.18;
+  }
+
+  .polygon-backdrop__cluster--bottom-right {
+    opacity: 0.16;
+  }
+}

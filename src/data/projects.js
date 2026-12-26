@@ -48,6 +48,32 @@ export const projects = [
     imageAlt: "Capa do projeto FinLedger • Gestão Financeira Pessoal exibindo gráficos de fluxo de caixa e evolução patrimonial",
     accent: "#7C00FF",
   },
+  {
+    id: "jogo-memoria-lis-libras",
+    type: "Acessibilidade • Web Offline",
+    title: "Jogo da Memória Didático (LIS / Libras)",
+    description:
+      "Material didático visual e acessível para estudantes indígenas surdos, baseado no Minidicionário de Libras/Português e Sinais Emergentes Indígenas (Terena), com versão 100% offline para uso sem internet.",
+    technologies: [
+      "LIS / Libras",
+      "Educação Indígena",
+      "Acessibilidade",
+      "100% Offline",
+      "Design Didático",
+      "Web App",
+    ],
+    highlights: [
+      "Material didático visual acessível criado para apoiar a alfabetização e o aprendizado de estudantes indígenas surdos.",
+      "Baseado no Minidicionário de Libras/Português e Sinais Emergentes Indígenas (povo Terena), integrando língua de sinais e identidade cultural.",
+      "Versão 100% offline pronta para funcionar em escolas e comunidades sem acesso à internet, além de demo online publicada na Vercel.",
+    ],
+    github: "https://github.com/mktproficial/jogo-didatico-libras",
+    demo: "https://jogo-didatico-libras.vercel.app/",
+    image: "/jogo%20memoria%20lis.jpeg",
+    imageAlt:
+      "Capa do projeto Jogo da Memória Didático (LIS / Libras) exibindo tabuleiro interativo acessível, cartas ilustradas e versão 100% offline",
+    accent: "#B44CFF",
+  },
 ];
 
 // Estrutura preparada para adicionar novos projetos futuramente:

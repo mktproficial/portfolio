@@ -12,7 +12,6 @@ import {
 import {
   MKHexMesh,
   MKHexSymbol,
-  MKInstitutionalMark,
 } from "../../components/Brand/BrandMark";
 import { GitHubIcon, LinkedInIcon } from "../../components/Icons/BrandIcons";
 import { profile } from "../../data/profile";
@@ -46,7 +45,7 @@ const OVERVIEW_BLOCKS = [
     index: "03",
     eyebrow: "Projetos",
     title: "Ideias que viraram código",
-    summary: `${projects.length} projetos em destaque unindo interfaces responsivas, dashboards, UI/UX e APIs REST.`,
+    summary: `${projects.length} projetos em destaque unindo interfaces responsivas, dashboards, UI/UX, acessibilidade e APIs REST.`,
     highlights: projects.map((project) => project.title),
     to: "/projetos",
     icon: FolderKanban,
@@ -86,25 +85,21 @@ export default function HomePage() {
         <div className="home-hero__glow home-hero__glow--b" aria-hidden="true" />
 
         <div className="container home-hero__inner">
-          <motion.div className="home-hero__brand" {...fadeUp(0)}>
-            <MKInstitutionalMark />
-          </motion.div>
-
-          <motion.p className="home-hero__eyebrow" {...fadeUp(0.06)}>
+          <motion.p className="home-hero__eyebrow" {...fadeUp(0)}>
             <span className="home-hero__eyebrow-line" aria-hidden="true" />
             <span>{profile.role}</span>
           </motion.p>
 
-          <motion.h1 id="home-heading" className="home-hero__title" {...fadeUp(0.12)}>
+          <motion.h1 id="home-heading" className="home-hero__title" {...fadeUp(0.06)}>
             {profile.name}
             <span className="home-hero__dot">.</span>
           </motion.h1>
 
-          <motion.p className="home-hero__lead" {...fadeUp(0.18)}>
+          <motion.p className="home-hero__lead" {...fadeUp(0.12)}>
             {profile.headline}
           </motion.p>
 
-          <motion.div className="home-hero__actions" {...fadeUp(0.24)}>
+          <motion.div className="home-hero__actions" {...fadeUp(0.18)}>
             <Link to="/projetos" className="btn btn-primary">
               <span>Ver projetos</span>
               <ArrowRight size={17} strokeWidth={1.8} aria-hidden="true" />
@@ -114,7 +109,7 @@ export default function HomePage() {
             </Link>
           </motion.div>
 
-          <motion.div className="home-hero__meta" {...fadeUp(0.3)}>
+          <motion.div className="home-hero__meta" {...fadeUp(0.24)}>
             <span className="home-hero__status">
               <span className="home-hero__status-dot" aria-hidden="true" />
               <span>{profile.availability}</span>

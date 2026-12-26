@@ -15,7 +15,7 @@ import {
   ArrowUpRight,
   Minimize2,
 } from "lucide-react";
-import { MKPolyhedronIcon } from "../Brand/BrandMark";
+import DodecahedronOrb from "./DodecahedronOrb";
 import { GitHubIcon, LinkedInIcon } from "../Icons/BrandIcons";
 import { profile } from "../../data/profile";
 import { isNonEmptyString } from "../../utils/scrollToSection";
@@ -32,6 +32,7 @@ const NAV_ITEMS = [
 
 export default function FloatingNav() {
   const [isOpen, setIsOpen] = useState(false);
+  const [isTriggerHovered, setIsTriggerHovered] = useState(false);
   const [actionsOpenPath, setActionsOpenPath] = useState(null);
   const [copied, setCopied] = useState(false);
 
@@ -134,19 +135,31 @@ export default function FloatingNav() {
                 ref={triggerRef}
                 type="button"
                 className="floating-nav__trigger"
-                onClick={() => setIsOpen(true)}
+                onClick={() => {
+                  setIsTriggerHovered(false);
+                  setIsOpen(true);
+                }}
+                onMouseEnter={() => setIsTriggerHovered(true)}
+                onMouseLeave={() => setIsTriggerHovered(false)}
+                onFocus={() => setIsTriggerHovered(true)}
+                onBlur={() => setIsTriggerHovered(false)}
                 aria-label="Abrir navegação principal"
                 aria-expanded={false}
                 aria-controls="mk-floating-nav"
                 initial={reduce ? { opacity: 1 } : { opacity: 0, scale: 0.84, y: 10 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={reduce ? { opacity: 0 } : { opacity: 0, scale: 0.84, y: 8 }}
-                whileHover={reduce ? undefined : { scale: 1.06, y: -2 }}
-                whileTap={reduce ? undefined : { scale: 0.96 }}
+                whileHover={reduce ? undefined : { scale: 1.07, y: -2 }}
+                whileTap={reduce ? undefined : { scale: 0.95 }}
                 transition={dockTransition}
               >
                 <span className="floating-nav__trigger-glow" aria-hidden="true" />
-                <MKPolyhedronIcon size={36} className="floating-nav__trigger-icon" />
+                <DodecahedronOrb
+                  size={58}
+                  hovered={isTriggerHovered}
+                  reducedMotion={Boolean(reduce)}
+                  className="floating-nav__trigger-orb"
+                />
                 <span className="sr-only">Menu de navegação</span>
               </motion.button>
             ) : (

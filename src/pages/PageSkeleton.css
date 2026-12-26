@@ -1,6 +1,15 @@
 .page-view {
+  position: relative;
+  z-index: 1;
   padding: calc(var(--header-height) + 44px) 0 88px;
   min-height: calc(100svh - 220px);
+  background: transparent;
+}
+
+.page-view.about,
+.page-view.projects,
+.page-view.contact {
+  background: transparent;
 }
 
 /* Barra superior contextual na página de Projetos */
