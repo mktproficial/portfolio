@@ -13,7 +13,7 @@ import {
   MKHexMesh,
   MKHexSymbol,
 } from "../../components/Brand/BrandMark";
-import { GitHubIcon, LinkedInIcon } from "../../components/Icons/BrandIcons";
+import { LinkedInIcon, WhatsAppIcon } from "../../components/Icons/BrandIcons";
 import { profile } from "../../data/profile";
 import { skillGroups } from "../../data/skills";
 import { projects } from "../../data/projects";
@@ -45,7 +45,7 @@ const OVERVIEW_BLOCKS = [
     index: "03",
     eyebrow: "Projetos",
     title: "Ideias que viraram código",
-    summary: `${projects.length} projetos em destaque unindo interfaces responsivas, dashboards, UI/UX, acessibilidade e APIs REST.`,
+    summary: `${projects.length} projetos em destaque entre interfaces responsivas, dashboards, jogos educativos, acessibilidade e benchmark de algoritmos.`,
     highlights: projects.map((project) => project.title),
     to: "/projetos",
     icon: FolderKanban,
@@ -64,7 +64,7 @@ const OVERVIEW_BLOCKS = [
 
 export default function HomePage() {
   const reduce = useReducedMotion();
-  const hasGithub = isNonEmptyString(profile.github);
+  const hasWhatsapp = isNonEmptyString(profile.whatsapp);
   const hasLinkedin = isNonEmptyString(profile.linkedin);
 
   const fadeUp = (delay = 0) => ({
@@ -210,21 +210,23 @@ export default function HomePage() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="overview-card__chip"
+                      aria-label="Abrir perfil no LinkedIn"
                     >
                       <LinkedInIcon size={15} strokeWidth={1.8} />
                       <span>LinkedIn</span>
                       <ArrowUpRight size={13} aria-hidden="true" />
                     </a>
                   )}
-                  {hasGithub && (
+                  {hasWhatsapp && (
                     <a
-                      href={profile.github}
+                      href={profile.whatsapp}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="overview-card__chip"
+                      aria-label="Conversar pelo WhatsApp"
                     >
-                      <GitHubIcon size={15} strokeWidth={1.8} />
-                      <span>GitHub</span>
+                      <WhatsAppIcon size={15} strokeWidth={1.8} />
+                      <span>WhatsApp</span>
                       <ArrowUpRight size={13} aria-hidden="true" />
                     </a>
                   )}

@@ -3,9 +3,9 @@ import { Link } from "react-router";
 import { motion, useReducedMotion } from "framer-motion";
 import { Mail, Copy, Check, ArrowUpRight, MapPin } from "lucide-react";
 import {
-  GitHubIcon,
   InstagramIcon,
   LinkedInIcon,
+  WhatsAppIcon,
 } from "../../components/Icons/BrandIcons";
 import PageHeader from "../../components/PageHeader/PageHeader";
 import { profile } from "../../data/profile";
@@ -18,7 +18,7 @@ export default function ContactPage() {
   const [copied, setCopied] = useState(false);
 
   const email = isNonEmptyString(profile.email) ? profile.email.trim() : "";
-  const github = isNonEmptyString(profile.github) ? profile.github.trim() : "";
+  const whatsapp = isNonEmptyString(profile.whatsapp) ? profile.whatsapp.trim() : "";
   const instagram = isNonEmptyString(profile.instagram) ? profile.instagram.trim() : "";
   const linkedin = isNonEmptyString(profile.linkedin) ? profile.linkedin.trim() : "";
 
@@ -54,6 +54,7 @@ export default function ContactPage() {
           label: "E-mail",
           value: email,
           href: `mailto:${email}`,
+          ariaLabel: `Enviar e-mail para ${email}`,
           icon: Mail,
           external: false,
           disabled: false,
@@ -65,6 +66,7 @@ export default function ContactPage() {
           label: "LinkedIn",
           value: linkedin.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""),
           href: linkedin,
+          ariaLabel: "Abrir perfil no LinkedIn",
           icon: LinkedInIcon,
           external: true,
           disabled: false,
@@ -74,17 +76,19 @@ export default function ContactPage() {
           label: "LinkedIn",
           value: "LinkedIn em breve",
           href: "",
+          ariaLabel: "LinkedIn em breve",
           icon: LinkedInIcon,
           external: false,
           disabled: true,
         },
-    github
+    whatsapp
       ? {
-          key: "github",
-          label: "GitHub",
-          value: github.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""),
-          href: github,
-          icon: GitHubIcon,
+          key: "whatsapp",
+          label: "WhatsApp",
+          value: "+55 (98) 9902-1052",
+          href: whatsapp,
+          ariaLabel: "Conversar pelo WhatsApp",
+          icon: WhatsAppIcon,
           external: true,
           disabled: false,
         }
@@ -95,6 +99,7 @@ export default function ContactPage() {
           label: "Instagram",
           value: instagram.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""),
           href: instagram,
+          ariaLabel: "Abrir perfil no Instagram",
           icon: InstagramIcon,
           external: true,
           disabled: false,
@@ -129,7 +134,7 @@ export default function ContactPage() {
                 <span>{profile.location}</span>
               </div>
               <p className="contact-page__note">
-                Prefere agilidade? Envie um e-mail direto, conecte-se pelo LinkedIn ou acompanhe os repositórios no GitHub.
+                Prefere agilidade? Envie um e-mail direto, fale comigo pelo WhatsApp ou conecte-se pelo LinkedIn.
               </p>
             </div>
           </motion.div>
@@ -174,6 +179,7 @@ export default function ContactPage() {
                       key={item.key}
                       className="contact-item"
                       href={item.href}
+                      aria-label={item.ariaLabel}
                       target={isExternal ? "_blank" : undefined}
                       rel={isExternal ? "noopener noreferrer" : undefined}
                     >

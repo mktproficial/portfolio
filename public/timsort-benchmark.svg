@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Análise de Desempenho — Timsort em C, Java e Python">
+  <defs>
+    <linearGradient id="bg-tim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050509" />
+      <stop offset="55%" stop-color="#0e0b1a" />
+      <stop offset="100%" stop-color="#07060d" />
+    </linearGradient>
+    <radialGradient id="tim-glow-a" cx="72%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#7c00ff" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#d900ff" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#050509" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="tim-glow-b" cx="15%" cy="82%" r="42%">
+      <stop offset="0%" stop-color="#d900ff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#050509" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="tim-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d900ff" />
+      <stop offset="100%" stop-color="#7c00ff" />
+    </linearGradient>
+    <linearGradient id="bar-c" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d900ff" />
+      <stop offset="100%" stop-color="#ff5cf4" />
+    </linearGradient>
+    <linearGradient id="bar-java" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c00ff" />
+      <stop offset="100%" stop-color="#b44cff" />
+    </linearGradient>
+    <linearGradient id="bar-py" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e239e" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="panel-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d900ff" stop-opacity="0.52" />
+      <stop offset="50%" stop-color="#7c00ff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08" />
+    </linearGradient>
+    <pattern id="grid-tim" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#7c00ff" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="url(#bg-tim)" />
+  <rect width="1600" height="900" fill="url(#grid-tim)" />
+  <rect width="1600" height="900" fill="url(#tim-glow-a)" />
+  <rect width="1600" height="900" fill="url(#tim-glow-b)" />
+
+  <!-- Subtle Hex Accent -->
+  <g fill="none" stroke="url(#tim-accent)" stroke-opacity="0.16" stroke-width="2">
+    <polygon points="1468,94 1520,124 1520,184 1468,214 1416,184 1416,124" />
+    <polygon points="104,760 144,783 144,829 104,852 64,829 64,783" />
+  </g>
+
+  <!-- Left Content -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif">
+    <!-- Badge -->
+    <rect x="96" y="138" width="340" height="40" rx="20" fill="#7c00ff" fill-opacity="0.16" stroke="#d900ff" stroke-opacity="0.45" />
+    <circle cx="122" cy="158" r="5" fill="#d900ff" />
+    <text x="140" y="164" fill="#e6b8ff" font-size="15.5" font-weight="600" letter-spacing="1.8" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">BENCHMARK • ORDENAÇÃO CSV</text>
+
+    <!-- Title -->
+    <text x="96" y="274" fill="#ffffff" font-size="76" font-weight="700" letter-spacing="-2.5">Timsort</text>
+    <text x="96" y="344" fill="#e3dbf5" font-size="40" font-weight="600" letter-spacing="-0.8">Análise de Desempenho</text>
+    <rect x="96" y="374" width="132" height="5" rx="2.5" fill="url(#tim-accent)" />
+
+    <!-- Description -->
+    <text x="96" y="438" fill="#c7bfd9" font-size="23">Comparativo empírico de tempo de ordenação</text>
+    <text x="96" y="474" fill="#c7bfd9" font-size="23">de inteiros em CSV entre três linguagens,</text>
+    <text x="96" y="510" fill="#9c94b2" font-size="21">acompanhado de artigo metodológico.</text>
+
+    <!-- Language & Method Pills -->
+    <g transform="translate(96, 574)" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">
+      <rect x="0" y="0" width="92" height="48" rx="12" fill="#161224" stroke="#d900ff" stroke-opacity="0.55" />
+      <text x="46" y="31" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">C</text>
+
+      <rect x="108" y="0" width="124" height="48" rx="12" fill="#161224" stroke="#9b30ff" stroke-opacity="0.55" />
+      <text x="170" y="31" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">Java</text>
+
+      <rect x="248" y="0" width="152" height="48" rx="12" fill="#161224" stroke="#7c00ff" stroke-opacity="0.55" />
+      <text x="324" y="31" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">Python</text>
+
+      <rect x="0" y="66" width="246" height="46" rx="12" fill="#110e1c" stroke="#362c4a" />
+      <text x="123" y="95" text-anchor="middle" fill="#d166ff" font-size="16" font-weight="600">Artigo Metodológico</text>
+
+      <rect x="262" y="66" width="138" height="46" rx="12" fill="#110e1c" stroke="#362c4a" />
+      <text x="331" y="95" text-anchor="middle" fill="#c7bfd9" font-size="16">O(n log n)</text>
+    </g>
+  </g>
+
+  <!-- Right Benchmark Dashboard Mockup -->
+  <g transform="translate(736, 114)">
+    <rect x="0" y="0" width="768" height="672" rx="26" fill="#0f0d18" fill-opacity="0.95" stroke="url(#panel-border)" stroke-width="2" />
+
+    <!-- Header bar -->
+    <circle cx="38" cy="36" r="7" fill="#3a2f52" />
+    <circle cx="62" cy="36" r="7" fill="#523778" />
+    <circle cx="86" cy="36" r="7" fill="#d900ff" />
+    <text x="114" y="42" fill="#9c94b2" font-size="14" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">benchmark_timsort.csv</text>
+    <rect x="572" y="22" width="160" height="28" rx="14" fill="#7c00ff" fill-opacity="0.2" stroke="#d900ff" stroke-opacity="0.38" />
+    <text x="652" y="41" text-anchor="middle" fill="#e6b8ff" font-size="12.5" font-weight="600" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">C · JAVA · PYTHON</text>
+    <line x1="28" y1="68" x2="740" y2="68" stroke="#251e36" stroke-width="1.5" />
+
+    <!-- Section 1: Comparative Time Bars -->
+    <g transform="translate(38, 96)">
+      <text x="0" y="16" fill="#a89ec0" font-size="13.5" font-weight="600" letter-spacing="1.8" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">TEMPO RELATIVO DE ORDENAÇÃO (MENOR = MELHOR)</text>
+
+      <!-- C Bar -->
+      <text x="0" y="62" fill="#ffffff" font-size="18" font-weight="700" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">C</text>
+      <text x="116" y="62" fill="#a89ec0" font-size="14" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">Execução nativa compilada</text>
+      <rect x="0" y="76" width="692" height="24" rx="12" fill="#181429" />
+      <rect x="0" y="76" width="218" height="24" rx="12" fill="url(#bar-c)" />
+
+      <!-- Java Bar -->
+      <text x="0" y="138" fill="#ffffff" font-size="18" font-weight="700" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">Java</text>
+      <text x="116" y="138" fill="#a89ec0" font-size="14" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">JVM + otimização JIT</text>
+      <rect x="0" y="152" width="692" height="24" rx="12" fill="#181429" />
+      <rect x="0" y="152" width="386" height="24" rx="12" fill="url(#bar-java)" />
+
+      <!-- Python Bar -->
+      <text x="0" y="214" fill="#ffffff" font-size="18" font-weight="700" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">Python</text>
+      <text x="116" y="214" fill="#a89ec0" font-size="14" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">Implementação de referência</text>
+      <rect x="0" y="228" width="692" height="24" rx="12" fill="#181429" />
+      <rect x="0" y="228" width="596" height="24" rx="12" fill="url(#bar-py)" />
+    </g>
+
+    <!-- Section 2: Scaling Curve + CSV Pipeline -->
+    <g transform="translate(38, 384)">
+      <!-- Curve Card -->
+      <rect x="0" y="0" width="424" height="248" rx="18" fill="#141122" stroke="#2b2340" />
+      <text x="24" y="34" fill="#d166ff" font-size="13" font-weight="600" letter-spacing="1.5" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">CRESCIMENTO POR VOLUME (N)</text>
+
+      <!-- Chart Grid Lines -->
+      <g stroke="#28203c" stroke-width="1">
+        <line x1="28" y1="74" x2="396" y2="74" />
+        <line x1="28" y1="118" x2="396" y2="118" />
+        <line x1="28" y1="162" x2="396" y2="162" />
+        <line x1="28" y1="206" x2="396" y2="206" />
+      </g>
+
+      <!-- Curves -->
+      <path d="M 32 202 C 120 198, 220 184, 392 156" fill="none" stroke="#ff5cf4" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 32 200 C 120 190, 220 156, 392 110" fill="none" stroke="#b44cff" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 32 196 C 120 176, 220 124, 392 66" fill="none" stroke="#7c00ff" stroke-width="3.5" stroke-linecap="round" />
+
+      <!-- Dots at end -->
+      <circle cx="392" cy="156" r="5" fill="#ff5cf4" />
+      <circle cx="392" cy="110" r="5" fill="#b44cff" />
+      <circle cx="392" cy="66" r="5" fill="#7c00ff" />
+
+      <!-- Axis labels -->
+      <text x="32" y="232" fill="#8d84a6" font-size="12" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">10³</text>
+      <text x="196" y="232" fill="#8d84a6" font-size="12" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">10⁴</text>
+      <text x="364" y="232" fill="#8d84a6" font-size="12" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">10⁵+</text>
+
+      <!-- CSV + Method Card -->
+      <rect x="444" y="0" width="248" height="248" rx="18" fill="#141122" stroke="#2b2340" />
+      <text x="466" y="34" fill="#d166ff" font-size="13" font-weight="600" letter-spacing="1.5" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">DATASET CSV</text>
+
+      <g font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="13.5">
+        <rect x="466" y="54" width="204" height="34" rx="8" fill="#1c1730" />
+        <text x="480" y="76" fill="#cfc7e6">48219, 1024, 98</text>
+        <rect x="466" y="96" width="204" height="34" rx="8" fill="#1c1730" />
+        <text x="480" y="118" fill="#cfc7e6">7310, 512, 9912</text>
+        <rect x="466" y="138" width="204" height="34" rx="8" fill="#7c00ff" fill-opacity="0.22" stroke="#d900ff" stroke-opacity="0.45" />
+        <text x="480" y="160" fill="#ffffff">98, 512, 1024...</text>
+      </g>
+
+      <text x="466" y="204" fill="#a89ec0" font-size="12.5" font-family="system-ui, -apple-system, sans-serif">Runs + Merge adaptativo</text>
+      <text x="466" y="226" fill="#d166ff" font-size="12.5" font-weight="600" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace">Metodologia Reprodutível</text>
+    </g>
+  </g>
+</svg>

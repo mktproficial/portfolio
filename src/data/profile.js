@@ -16,6 +16,7 @@ export const profile = {
   ],
   // Canais de contato e redes sociais (deixe em branco se ainda não houver perfil)
   email: "guime.polo05@gmail.com",
+  whatsapp: "https://wa.me/559899021052?s=t",
   github: "https://github.com/mktproficial",
   instagram: "https://www.instagram.com/g.mktproficial/",
   linkedin: "https://www.linkedin.com/in/guilherme-mk",

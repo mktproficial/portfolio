@@ -74,6 +74,58 @@ export const projects = [
       "Capa do projeto Jogo da Memória Didático (LIS / Libras) exibindo tabuleiro interativo acessível, cartas ilustradas e versão 100% offline",
     accent: "#B44CFF",
   },
+  {
+    id: "jogo-semantica",
+    type: "Educação • Web Game",
+    title: "Jogo de Semântica (Sinônimos, Antônimos e Parônimos)",
+    description:
+      "Jogo educativo em português com Caça-palavras, Palavras Cruzadas e Anagrama para trabalhar sinônimos, antônimos e parônimos de forma interativa.",
+    technologies: [
+      "Caça-palavras",
+      "Palavras Cruzadas",
+      "Anagrama",
+      "Semântica PT-BR",
+      "Educação",
+      "Web App",
+    ],
+    highlights: [
+      "Três modalidades interativas reunidas em um único aplicativo: Caça-palavras, Palavras Cruzadas e Anagrama.",
+      "Conteúdo em português voltado à fixação prática de sinônimos, antônimos e parônimos.",
+      "Aplicação web responsiva publicada na Vercel para uso direto em sala de aula ou estudo autônomo.",
+    ],
+    github: "https://github.com/mktproficial/jogo-semantica",
+    demo: "https://desafio-das-palavras-semantica.vercel.app/",
+    image: "/jogo-semantica.svg",
+    imageAlt:
+      "Capa do projeto Jogo de Semântica exibindo modos Caça-palavras, Palavras Cruzadas e Anagrama para sinônimos, antônimos e parônimos",
+    accent: "#D900FF",
+  },
+  {
+    id: "analise-desempenho-timsort",
+    type: "Algoritmos • Benchmark",
+    title: "Análise de Desempenho — Timsort (C, Java e Python)",
+    description:
+      "Benchmark e análise de tempo de ordenação de inteiros em CSV comparando implementações de Timsort em C, Java e Python, acompanhado de artigo metodológico.",
+    technologies: [
+      "C",
+      "Java",
+      "Python",
+      "Timsort",
+      "Benchmark CSV",
+      "Artigo Metodológico",
+    ],
+    highlights: [
+      "Implementação e benchmark comparativo do algoritmo Timsort nas linguagens C, Java e Python.",
+      "Medição e análise do tempo de ordenação sobre conjuntos de inteiros armazenados em arquivos CSV.",
+      "Acompanhado de artigo metodológico detalhando os critérios experimentais, o ambiente de testes e a interpretação dos resultados.",
+    ],
+    github: "https://github.com/mktproficial/timsort",
+    demo: "",
+    image: "/timsort-benchmark.svg",
+    imageAlt:
+      "Capa do projeto Análise de Desempenho — Timsort comparando tempo de ordenação de inteiros em CSV em C, Java e Python",
+    accent: "#9B30FF",
+  },
 ];
 
 // Estrutura preparada para adicionar novos projetos futuramente:
