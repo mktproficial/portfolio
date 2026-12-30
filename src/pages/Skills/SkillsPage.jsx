@@ -2,10 +2,12 @@ import { Link } from "react-router";
 import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowRight,
+  Bot,
   Code2,
   Server,
   Database,
   Layout,
+  Users,
   Wrench,
   Cpu,
 } from "lucide-react";
@@ -21,6 +23,8 @@ const iconMap = {
   layout: Layout,
   wrench: Wrench,
   cpu: Cpu,
+  bot: Bot,
+  users: Users,
 };
 
 export default function SkillsPage() {
@@ -31,8 +35,8 @@ export default function SkillsPage() {
       <div className="container">
         <PageHeader
           headingId="skills-page-heading"
-          title="Ferramentas e tecnologias que fazem parte do meu repertório."
-          description="Um panorama das linguagens, ferramentas e áreas com as quais trabalho e estudo."
+          title="Competências entre software, robótica e inovação."
+          description="Linguagens, sistemas embarcados, prototipação, CAD e vivências de ensino, arbitragem e liderança que compõem minha base técnica."
         />
 
         <div className="skills__grid">

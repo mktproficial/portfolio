@@ -3,17 +3,24 @@ export const profile = {
   name: "Guilherme Pereira Oliveira",
   shortName: "Guilherme",
   initials: "MK", // usado no logo e no favicon dinâmico/estático (escolhido intencionalmente)
-  role: "Desenvolvedor de Software & Robótica",
+  role: "Sistemas de Informação · Técnico em Eletroeletrônica",
   availability: "Disponível para oportunidades",
-  headline:
-    "Desenvolvimento de sistemas, automação e robótica com foco em lógica e solução prática.",
+  headline: "Transformando ideias em soluções através da tecnologia.",
   heroIntro:
-    "Tenho formação técnica em eletroeletrônica e experiência prática com programação, desenvolvimento de APIs, microcontroladores, CLPs e atividades em robótica.",
-  about: [
-    "Sou Guilherme Pereira Oliveira, técnico em eletroeletrônica com atuação prática entre software, automação e hardware — desenvolvendo APIs, aplicações web e integrando microcontroladores e CLPs.",
-    "Desde o final de 2022 atuo com robótica, participando de projetos, competições e arbitragem. Essa vivência fortalece minha análise técnica, raciocínio lógico, trabalho em equipe e resolução de problemas sob pressão.",
-    "Levo essa base multidisciplinar para o desenvolvimento de sistemas, unindo organização de código, atenção aos detalhes e evolução contínua.",
+    "Estudante de Sistemas de Informação e Técnico em Eletroeletrônica, com experiência prática em desenvolvimento de software, robótica, automação e prototipação de soluções tecnológicas. Tenho interesse em compreender problemas, explorar possibilidades e desenvolver soluções que conectem tecnologia e necessidades reais.",
+  heroTags: [
+    "Desenvolvimento de Software",
+    "Robótica",
+    "Automação",
+    "Inovação",
   ],
+  about: [
+    "Sou estudante de Sistemas de Informação e Técnico em Eletroeletrônica, com uma trajetória construída a partir da curiosidade por tecnologia e da vontade de entender como as coisas funcionam.",
+    "Meu contato com a programação começou durante a formação técnica e, desde então, venho explorando especialmente desenvolvimento de software, robótica, automação, IoT e sistemas embarcados.",
+    "Gosto de investigar problemas, pesquisar abordagens, experimentar tecnologias e assumir postura ativa em projetos coletivos — contribuindo com ideias, organização, decisões técnicas e acompanhamento das entregas.",
+  ],
+  aboutQuote:
+    "A tecnologia ganha valor quando resolve problemas reais, unindo criatividade, planejamento e execução técnica.",
   // Canais de contato e redes sociais (deixe em branco se ainda não houver perfil)
   email: "guime.polo05@gmail.com",
   whatsapp: "https://wa.me/559899021052?s=t",
@@ -22,9 +29,9 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/guilherme-mk",
   location: "São Luís, Maranhão, Brasil",
   // Usado no footer, favicon dinâmico e metadados (SEO)
-  siteTitle: "Guilherme Pereira Oliveira | Software & Robótica",
+  siteTitle: "Guilherme Pereira Oliveira | Software, Robótica & Automação",
   siteDescription:
-    "Portfólio de Guilherme Pereira Oliveira (MK) — tecnologia, desenvolvimento de sistemas, APIs, eletroeletrônica, automação e robótica em São Luís, Maranhão.",
+    "Portfólio de Guilherme Pereira Oliveira (MK) — estudante de Sistemas de Informação e Técnico em Eletroeletrônica, com experiência em desenvolvimento de software, robótica, automação, prototipação e inovação em São Luís, Maranhão.",
   // Opcional: preencha somente após publicar em um domínio definitivo
   siteUrl: "",
 };

@@ -114,7 +114,7 @@ export default function Contact() {
               headingId="contact-heading"
               eyebrow="Contato"
               title="Vamos construir algo juntos?"
-              description="Estou aberto a novas oportunidades, projetos e conversas sobre desenvolvimento de sistemas, automação e robótica."
+              description="Aberto a oportunidades, projetos, desafios de inovação e conversas sobre desenvolvimento de software, robótica e automação."
             />
 
             <motion.div

@@ -22,7 +22,7 @@ export default function Projects() {
             headingId="projects-heading"
             eyebrow="Projetos"
             title="Ideias que viraram código."
-            description="Uma seleção de projetos que representam minha forma de pensar, construir e resolver problemas."
+            description="Projetos que conectam desenvolvimento de software, acessibilidade, educação e análise técnica na solução de problemas reais."
           />
 
           {hasGithub && (

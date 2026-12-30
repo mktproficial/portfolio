@@ -25,19 +25,29 @@ const OVERVIEW_BLOCKS = [
   {
     index: "01",
     eyebrow: "Sobre",
-    title: "Entre programação, sistemas e robótica",
+    title: "Curiosidade técnica e atuação prática",
     summary:
-      "Sou Guilherme Pereira Oliveira, técnico em eletroeletrônica com atuação prática entre software, automação e hardware.",
-    highlights: ["Eletroeletrônica", "APIs & Web", "Robótica desde 2022"],
+      "Estudante de Sistemas de Informação e Técnico em Eletroeletrônica, unindo software, robótica, automação, IoT, ensino e inovação.",
+    highlights: [
+      "Sistemas de Informação",
+      "Eletroeletrônica",
+      "Robótica & IoT",
+      "Liderança & Ensino",
+    ],
     to: "/sobre",
     icon: User,
   },
   {
     index: "02",
     eyebrow: "Habilidades",
-    title: "Stack técnica e automação",
-    summary: `${skillGroups.length} frentes técnicas reunindo linguagens, backend, banco de dados, frontend, ferramentas e robótica.`,
-    highlights: ["Java & Spring Boot", "React", "MySQL", "CLPs"],
+    title: "Software, embarcado, prototipação e ensino",
+    summary: `${skillGroups.length} frentes que reúnem linguagens, web e APIs, microcontroladores, robótica educacional, prototipação, CAD e liderança.`,
+    highlights: [
+      "HTML/CSS/JS · Python · C++",
+      "Arduino · ESP32 · LEGO",
+      "React · Java · Spring",
+      "Figma & CAD",
+    ],
     to: "/habilidades",
     icon: Cpu,
   },
@@ -45,7 +55,7 @@ const OVERVIEW_BLOCKS = [
     index: "03",
     eyebrow: "Projetos",
     title: "Ideias que viraram código",
-    summary: `${projects.length} projetos em destaque entre interfaces responsivas, dashboards, jogos educativos, acessibilidade e benchmark de algoritmos.`,
+    summary: `${projects.length} projetos em destaque entre plataformas web, dashboards, acessibilidade em Libras, jogos educativos e benchmark de algoritmos.`,
     highlights: projects.map((project) => project.title),
     to: "/projetos",
     icon: FolderKanban,
@@ -54,9 +64,14 @@ const OVERVIEW_BLOCKS = [
   {
     index: "04",
     eyebrow: "Trajetória",
-    title: "O caminho até aqui",
-    summary: `${journeyItems.length} marcos entre competições e arbitragem em robótica, eletroeletrônica, automação e software.`,
-    highlights: ["Competições & Arbitragem", "Microcontroladores", "Sistemas"],
+    title: "Da eletrônica à inovação aplicada",
+    summary: `${journeyItems.length} marcos entre hackathons no Porto do Itaqui, plataforma em Libras, robótica, arbitragem nacional, ensino e extensão.`,
+    highlights: [
+      "Hackathons Itaqui",
+      "Plataforma em Libras",
+      "Arbitragem LNR & FIRA",
+      "Ensino de Robótica",
+    ],
     to: "/trajetoria",
     icon: Compass,
   },
@@ -99,7 +114,27 @@ export default function HomePage() {
             {profile.headline}
           </motion.p>
 
-          <motion.div className="home-hero__actions" {...fadeUp(0.18)}>
+          {isNonEmptyString(profile.heroIntro) && (
+            <motion.p className="home-hero__summary" {...fadeUp(0.15)}>
+              {profile.heroIntro}
+            </motion.p>
+          )}
+
+          {Array.isArray(profile.heroTags) && profile.heroTags.length > 0 && (
+            <motion.ul
+              className="home-hero__tags"
+              aria-label="Áreas de atuação"
+              {...fadeUp(0.18)}
+            >
+              {profile.heroTags.map((tag) => (
+                <li key={tag} className="home-hero__tag">
+                  {tag}
+                </li>
+              ))}
+            </motion.ul>
+          )}
+
+          <motion.div className="home-hero__actions" {...fadeUp(0.22)}>
             <Link to="/projetos" className="btn btn-primary">
               <span>Ver projetos</span>
               <ArrowRight size={17} strokeWidth={1.8} aria-hidden="true" />
@@ -198,7 +233,7 @@ export default function HomePage() {
                 <p className="overview-card__eyebrow">Contato</p>
                 <h3 className="overview-card__title">Vamos construir algo juntos?</h3>
                 <p className="overview-card__summary">
-                  Canais diretos abertos para oportunidades, projetos e conversas sobre sistemas, automação e robótica.
+                  Canais diretos abertos para oportunidades, projetos, desafios de inovação e conversas sobre software, robótica e automação.
                 </p>
               </div>
 

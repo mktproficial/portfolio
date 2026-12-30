@@ -113,7 +113,7 @@ export default function ContactPage() {
         <PageHeader
           headingId="contact-page-heading"
           title="Vamos construir algo juntos?"
-          description="Estou aberto a novas oportunidades, projetos e conversas sobre desenvolvimento de sistemas, automação e robótica."
+          description="Aberto a oportunidades, projetos, desafios de inovação e conversas sobre desenvolvimento de software, robótica e automação."
         />
 
         <div className="contact__grid">

@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
-import { Bot, Cpu, Code2, Sparkles } from "lucide-react";
+import { Bot, Cpu, Users, Sparkles } from "lucide-react";
 import { MKHexSymbol } from "../../components/Brand/BrandMark";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import { profile } from "../../data/profile";
@@ -7,24 +7,24 @@ import "./About.css";
 
 const highlights = [
   {
-    icon: Bot,
-    title: "Robótica & Competições",
-    text: "Vínculo desde o final de 2022, com participação em atividades, competições e arbitragem.",
-  },
-  {
     icon: Cpu,
-    title: "Hardware & Software",
-    text: "Da eletroeletrônica, microcontroladores e CLPs às aplicações web.",
+    title: "Formação & Base Técnica",
+    text: "Sistemas de Informação e Técnico em Eletroeletrônica — integrando software, automação, IoT e sistemas embarcados.",
   },
   {
-    icon: Code2,
-    title: "Sistemas & APIs",
-    text: "Desenvolvimento com lógica, organização e foco em problemas reais.",
+    icon: Bot,
+    title: "Além do Código",
+    text: "Vivência em equipes de robótica, competições, ensino, arbitragem e desafios de inovação.",
+  },
+  {
+    icon: Users,
+    title: "Liderança & Colaboração",
+    text: "Postura ativa em projetos coletivos: ideias, organização, decisões técnicas, comunicação e acompanhamento.",
   },
   {
     icon: Sparkles,
-    title: "Evolução constante",
-    text: "Análise técnica, trabalho em equipe e aprendizado contínuo.",
+    title: "Propósito Prático",
+    text: "Investigar problemas, testar abordagens e transformar tecnologia em soluções para necessidades reais.",
   },
 ];
 
@@ -44,8 +44,8 @@ export default function About() {
         <SectionTitle
           headingId="about-heading"
           eyebrow="Sobre mim"
-          title="Entre programação, sistemas e robótica."
-          description="Conectando hardware, automação e desenvolvimento de software em soluções reais."
+          title="Curiosidade técnica aplicada a problemas reais."
+          description="Estudante de Sistemas de Informação e Técnico em Eletroeletrônica, conectando programação, hardware, ensino e inovação."
           as="h2"
         />
 
@@ -100,7 +100,7 @@ export default function About() {
                   <span className="about__panel-quote-mark" aria-hidden="true">
                     &ldquo;
                   </span>
-                  Tecnologia é meio. O valor está no que ela resolve.
+                  {profile.aboutQuote}
                 </p>
               </div>
             </div>

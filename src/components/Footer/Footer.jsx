@@ -47,7 +47,7 @@ export default function Footer() {
               <span>INOVAÇÃO</span>
             </p>
             <p className="footer__tagline">
-              {profile.name} — desenvolvimento de sistemas, automação e robótica.
+              {profile.name} — desenvolvimento de software, robótica, automação e inovação.
             </p>
           </div>
 
