@@ -1,8 +1,17 @@
+export const JOURNEY_CATEGORIES = [
+  { id: "todos", label: "Todos" },
+  { id: "robotica", label: "Robótica" },
+  { id: "inovacao", label: "Inovação & Hackathons" },
+  { id: "projetos-tecnicos", label: "Projetos Técnicos" },
+];
+
 export const journeyItems = [
   {
     id: "hackathon-itaqui-graneis-2026",
+    category: "inovacao",
     period: "2026",
-    tag: "Hackathon · IoT & Web",
+    tag: "Inovação & Hackathons",
+    highlight: "Protótipo Web",
     title: "Hackathon Porto do Itaqui — Monitoramento de granéis líquidos",
     description:
       "Desafio voltado à detecção e prevenção de vazamento de granéis líquidos no ambiente portuário.",
@@ -15,8 +24,9 @@ export const journeyItems = [
   },
   {
     id: "supernova-sebrae-libras-2026",
+    category: "inovacao",
     period: "2026",
-    tag: "Inovação · Acessibilidade",
+    tag: "Inovação & Hackathons",
     title: "Supernova Sebrae — Evolução da plataforma educacional em Libras",
     description:
       "Retomada e amadurecimento da proposta iniciada em 2023, após o Ideathon Sebrae e a Liga Jovem.",
@@ -28,8 +38,10 @@ export const journeyItems = [
   },
   {
     id: "arbitragem-robotica-2025-2026",
+    category: "robotica",
     period: "2025–2026",
-    tag: "Robótica · Arbitragem",
+    tag: "Robótica",
+    highlight: "Árbitro",
     title: "Arbitragem em competições de robótica",
     description:
       "Atuação técnica e operacional em campeonatos regionais e nacionais de robótica.",
@@ -42,8 +54,9 @@ export const journeyItems = [
   },
   {
     id: "hackathon-itaqui-saude-2025",
+    category: "inovacao",
     period: "2025",
-    tag: "Hackathon · Segurança & IoT",
+    tag: "Inovação & Hackathons",
     highlight: "Convite CreativePack",
     title: "Hackathon Porto do Itaqui — Monitoramento da saúde dos trabalhadores",
     description:
@@ -57,11 +70,13 @@ export const journeyItems = [
   },
   {
     id: "ensino-robotica-2024",
+    category: "robotica",
     period: "2024",
-    tag: "Ensino · Robótica Educacional",
+    tag: "Robótica",
+    highlight: "Ensino",
     title: "Ensino de robótica",
     description:
-      "Aulas ministradas nas férias acadêmicas (julho e agosto de 2024) para estudantes do Ensino Fundamental I e II de escolas públicas de São José de Ribamar.",
+      "Aulas práticas nas férias (jul/ago 2024) para estudantes do Ensino Fundamental I e II de escolas públicas de São José de Ribamar.",
     bullets: [
       "Atividades presenciais em escolas públicas, incluindo aula prática na Escola do Bombeiro de São José de Ribamar.",
       "Encontros de 2 a 3 horas (individuais e em dupla) utilizando kits LEGO Mindstorms EV3 e LEGO SPIKE.",
@@ -70,9 +85,10 @@ export const journeyItems = [
   },
   {
     id: "expolog-sustentabilidade-2024",
+    category: "inovacao",
     period: "2024",
-    tag: "Inovação · Sustentabilidade",
-    highlight: "Etapa final",
+    tag: "Inovação & Hackathons",
+    highlight: "Finalista",
     title: "ExpoLog — Tecnologia e sustentabilidade",
     description:
       "Desafio de soluções tecnológicas para redução de emissões de CO₂ na cadeia logística.",
@@ -85,8 +101,9 @@ export const journeyItems = [
   },
   {
     id: "liga-jovem-2024",
+    category: "inovacao",
     period: "2024",
-    tag: "Inovação · Acessibilidade",
+    tag: "Inovação & Hackathons",
     highlight: "Fase regional · Prêmio Sebrae",
     title: "Liga Jovem — Evolução de uma ideia",
     description:
@@ -99,8 +116,9 @@ export const journeyItems = [
   },
   {
     id: "ideathon-sebrae-2023",
+    category: "inovacao",
     period: "2023",
-    tag: "Inovação · Acessibilidade",
+    tag: "Inovação & Hackathons",
     highlight: "1º lugar",
     title: "Ideathon Sebrae — 1º lugar",
     description:
@@ -113,8 +131,9 @@ export const journeyItems = [
   },
   {
     id: "equipe-atom-robotica-2022-2023",
+    category: "robotica",
     period: "2022–2023",
-    tag: "Robótica · Hardware & Código",
+    tag: "Robótica",
     highlight: "2º lugar · Universo IF 2023",
     title: "Primeiros passos na robótica — Equipe ATOM (IFMA São José de Ribamar)",
     description:
@@ -128,8 +147,10 @@ export const journeyItems = [
   },
   {
     id: "oficina-robotica-extensao",
+    category: "robotica",
     period: "Graduação",
-    tag: "Extensão · Ensino",
+    tag: "Robótica",
+    highlight: "Extensão",
     title: "Oficina de robótica — Extensão universitária",
     description:
       "Atividade de disciplina de extensão no campus voltada a estudantes de escola pública.",
@@ -140,8 +161,10 @@ export const journeyItems = [
   },
   {
     id: "projeto-integrador-bomba-incendio",
+    category: "projetos-tecnicos",
     period: "Ensino Médio",
-    tag: "Eletroeletrônica · CAD",
+    tag: "Projetos Técnicos",
+    highlight: "CAD & Orçamento",
     title: "Projeto Integrador — Sistema de bomba de incêndio",
     description:
       "Proposta técnica para instalação de sistema de bomba de incêndio no campus.",
@@ -156,5 +179,6 @@ export const journeyItems = [
 
 // Como usar:
 // - Edite, adicione ou remova itens livremente.
+// - "category" deve corresponder a um id em JOURNEY_CATEGORIES ("robotica", "inovacao", "projetos-tecnicos").
 // - Os campos "period", "tag", "highlight", "bullets" e "tags" são opcionais.
 // - Mantenha apenas informações reais e confirmáveis.
